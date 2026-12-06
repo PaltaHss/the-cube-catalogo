@@ -3928,10 +3928,9 @@
   "ver": "6.3-Legacy",
   "mods": 216,
   "size": "568 MB",
-  "preset": "grafito",
   "accent": "#8c00b3",
-  "icon": "/assets/pack-mxbd8upn-icon-5a45f8b12d.png",
-  "bg": "/assets/pack-mxbd8upn-bg-b0659b53d6.png",
+  "icon": "/assets/pack-mxbd8upn-icon-4072e0913d.png",
+  "bg": "/assets/pack-mxbd8upn-bg-0a8d6f00e2.png",
   "dim": 35,
   "offline": true,
   "mc": "1.16.5",
@@ -8439,6 +8438,9 @@
   "bgZoom": 100,
   "bgFit": "cover",
   "ramRec": 6,
-  "hidden": false
+  "hidden": false,
+  "glow": 0,
+  "hue": 0,
+  "changes": []
  }
 ]
