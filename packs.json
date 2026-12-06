@@ -3691,6 +3691,6 @@
   "bgY": 50,
   "bgZoom": 100,
   "bgFit": "cover",
-  "hidden": false
+  "hidden": true
  }
 ]
