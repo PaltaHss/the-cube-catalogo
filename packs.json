@@ -3687,9 +3687,9 @@
   "iconY": 50,
   "iconZoom": 129,
   "iconFit": "contain",
-  "bgX": 50,
-  "bgY": 50,
-  "bgZoom": 100,
+  "bgX": 52,
+  "bgY": 78,
+  "bgZoom": 103,
   "bgFit": "cover",
   "hidden": false
  }
