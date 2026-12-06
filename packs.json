@@ -6,11 +6,10 @@
   "ver": "0.1.1",
   "mods": 211,
   "size": "765 MB",
-  "preset": "grafito",
   "accent": "#700000",
   "icon": "/assets/pack-mxbawzh6-icon-f3a62cbd4d.png",
   "bg": "/assets/pack-mxbawzh6-bg-5f83037b7c.png",
-  "dim": 27,
+  "dim": 9,
   "offline": true,
   "mc": "1.20.1",
   "forgeInstaller": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-installer.jar",
@@ -3686,7 +3685,10 @@
   "bgY": 50,
   "bgZoom": 100,
   "bgFit": "cover",
-  "hidden": false
+  "hidden": false,
+  "glow": 34,
+  "hue": 11,
+  "changes": []
  },
  {
   "id": "pack-mxbd8upn",
