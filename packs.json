@@ -3916,7 +3916,7 @@
   "bgY": 50,
   "bgZoom": 100,
   "bgFit": "cover",
-  "hidden": false,
+  "hidden": true,
   "glow": 34,
   "hue": 11,
   "changes": []
