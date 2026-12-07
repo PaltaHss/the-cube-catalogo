@@ -8401,7 +8401,7 @@
   "accent": "#611a61",
   "icon": "/assets/pack-mxcrlfuf-icon-3568352feb.png",
   "bg": "/assets/pack-mxcrlfuf-bg-024506adef.png",
-  "dim": 15,
+  "dim": 62,
   "offline": true,
   "mc": "1.18.2",
   "forgeInstaller": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.18.2-40.3.11/forge-1.18.2-40.3.11-installer.jar",
