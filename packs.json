@@ -3,9 +3,9 @@
   "id": "pack-mxbawzh6",
   "name": "The Cube zero",
   "desc": "Zombies, TacZ & ruined cities",
-  "ver": "0.1.3",
-  "mods": 211,
-  "size": "765 MB",
+  "ver": "0.1.4",
+  "mods": 225,
+  "size": "927 MB",
   "accent": "#700000",
   "icon": "/assets/pack-mxbawzh6-icon-f3a62cbd4d.png",
   "bg": "/assets/pack-mxbawzh6-bg-7ceaaadcb6.png",
@@ -61,8 +61,8 @@
    },
    {
     "path": "config/badmobs-common.toml",
-    "sha1": "764e7299bc8399409a8db2473b01e5ab4dd57d84",
-    "size": 265521
+    "sha1": "cd9bb470a1f1781439ca142f31be87491d3bb64d",
+    "size": 274209
    },
    {
     "path": "config/bandits.json",
@@ -350,456 +350,6 @@
     "size": 872
    },
    {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/burn_mappings/overrides.json",
-    "sha1": "47958420d13d77bfb55cdd4ba2bc3c5f7a62d167",
-    "size": 699
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/bamboo_blocks.json",
-    "sha1": "f19c434ce70f940202c1de79f468db4c53dc3c83",
-    "size": 103
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_burnt_dirt.json",
-    "sha1": "f1e598adddde1c911ef185b917752b86390a0b6b",
-    "size": 175
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_burnt_farmland.json",
-    "sha1": "c925c16b038924cf31906dd9c8a03af4007e7db9",
-    "size": 191
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_fine_leaves.json",
-    "sha1": "8eb9848be8ef0953eee32c25ad23cce5189c4f77",
-    "size": 186
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_hollow_log.json",
-    "sha1": "017cbd5f7aeb4c4f3bef77f3acf3f9bf597a30cf",
-    "size": 196
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_large_leaves.json",
-    "sha1": "1e405d21697fb3f0ec8374e8f3b62ed410c1df42",
-    "size": 192
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_medium_leaves.json",
-    "sha1": "27dba4b6f9b9725c64665cbdba7dce8978678816",
-    "size": 189
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_small_log.json",
-    "sha1": "3fd8d2ce105f1e25d802e2e5464caa5b909f7a93",
-    "size": 188
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_branch.json",
-    "sha1": "fa9e93c316e88b17ef4a27c89536e5ba247094de",
-    "size": 182
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_button.json",
-    "sha1": "5d43c013c95204eb0f16dcf8b98cc652df7ed8d0",
-    "size": 267
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_carpet.json",
-    "sha1": "de71cd91010cc5105ffed29241ffa31d397f23b1",
-    "size": 184
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_crops.json",
-    "sha1": "48cf364f4cf254a03aa31af554f10cd5499ca72a",
-    "size": 180
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_door.json",
-    "sha1": "99ccb5600c57cec4da0c8851ed591b6c2cd7f767",
-    "size": 185
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_envelope.json",
-    "sha1": "62caaec5c1f072a1666ba74392115abf29f245bb",
-    "size": 192
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_fences.json",
-    "sha1": "1a9c041dd96fa0b80c1ebb570a4a4455c70410cb",
-    "size": 187
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_fence_gates.json",
-    "sha1": "1e3ccfb9f56d3333fb4ad08b055eee17af6b860e",
-    "size": 197
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_fern.json",
-    "sha1": "3c93568bfc8d3f22a3baa0f135dc4867eb38d867",
-    "size": 183
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_grass.json",
-    "sha1": "a9dec40612ecc3b22dbdc34cd46501e2855d2cf0",
-    "size": 189
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_log.json",
-    "sha1": "565e73d9ddf7c11f0abeaceecffe4b58498d89bd",
-    "size": 183
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_log_slow.json",
-    "sha1": "e02285942dedcc389541d7001b75e79b60c8c250",
-    "size": 183
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_moss.json",
-    "sha1": "7c9a370430855053fabb34bb745759408b987d01",
-    "size": 267
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_moss_carpet.json",
-    "sha1": "230acc6c735ec64a87affd1ea05d4c95e17ab530",
-    "size": 266
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_planks.json",
-    "sha1": "37dd001b956b938b410c9198d21496b90a799b77",
-    "size": 189
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_pressure_plate.json",
-    "sha1": "40afdb3f575633e4a66276d36c91b865202cead1",
-    "size": 291
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_root.json",
-    "sha1": "e970c352a5034ac1e67038c909aeec484f56737e",
-    "size": 185
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_sail.json",
-    "sha1": "f78c52274c5b3f7b8bd50537328084d887affc4c",
-    "size": 183
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_sail_frame.json",
-    "sha1": "4a065131b611ef40778bb7410b8edff21532bf66",
-    "size": 185
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_slabs.json",
-    "sha1": "d3119a34d13668aae94009521f872bc5d3599ed0",
-    "size": 3622
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_stairs.json",
-    "sha1": "7bad407b8d28c605b5ef619f0f24866c509e9690",
-    "size": 3694
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_stripped_log.json",
-    "sha1": "1b7497d7344030120e242a9ce704f62cac74034e",
-    "size": 201
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_stripped_wood.json",
-    "sha1": "90945f20f43167688d1ae4ce99fa5aacc86c1f81",
-    "size": 203
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_symmetric_sail.json",
-    "sha1": "290fec78761024b8d9fa95bbb8bebd6876732910",
-    "size": 184
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_tall_grass.json",
-    "sha1": "ee5ae6e7437ddd2a7f882bbb0f9ef76b19020c35",
-    "size": 191
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_trapdoor.json",
-    "sha1": "b1b92917d42cb957417593347262a89b8e95924f",
-    "size": 193
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_wood.json",
-    "sha1": "c7e2e98859561d364ad9b0bc93fc34b8f530483c",
-    "size": 185
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_smoldering_wool.json",
-    "sha1": "8266a8f20f15ba4a3cf10d9276e9796aa918ddb6",
-    "size": 181
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_vertical_slab.json",
-    "sha1": "ce2407b787d0443ff0f7ac443d73052fb82cb4b1",
-    "size": 1098
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/burns_to_wall.json",
-    "sha1": "174a3d50965a64b704dcf4d597508e84b0de8030",
-    "size": 4609
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/destroy_in_burn.json",
-    "sha1": "6963e36edbc85e651254268bbe55c280e85ed228",
-    "size": 194
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/fire_resistant.json",
-    "sha1": "0ecb825e0665e8ed4da9647210b1f974abd747c2",
-    "size": 186
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/vanilla_fire_burns_on.json",
-    "sha1": "fc3eeae80320fdad4b1b524785c81c795cf0768a",
-    "size": 192
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/data/burnt/tags/blocks/will_not_burn.json",
-    "sha1": "a8b3f120aed6ac5f019d59a04df6056f71567eae",
-    "size": 192
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/pack.mcmeta",
-    "sha1": "d5bdf399db3c72e2d585fc8227264ab832c1b177",
-    "size": 116
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261204-024645/README.txt",
-    "sha1": "998d0a2c45faef31d2d493e3de7e16cf59ed77b6",
-    "size": 5377
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/burn_mappings/overrides.json",
-    "sha1": "47958420d13d77bfb55cdd4ba2bc3c5f7a62d167",
-    "size": 699
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/bamboo_blocks.json",
-    "sha1": "f19c434ce70f940202c1de79f468db4c53dc3c83",
-    "size": 103
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_burnt_dirt.json",
-    "sha1": "f1e598adddde1c911ef185b917752b86390a0b6b",
-    "size": 175
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_burnt_farmland.json",
-    "sha1": "c925c16b038924cf31906dd9c8a03af4007e7db9",
-    "size": 191
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_fine_leaves.json",
-    "sha1": "8eb9848be8ef0953eee32c25ad23cce5189c4f77",
-    "size": 186
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_hollow_log.json",
-    "sha1": "017cbd5f7aeb4c4f3bef77f3acf3f9bf597a30cf",
-    "size": 196
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_large_leaves.json",
-    "sha1": "1e405d21697fb3f0ec8374e8f3b62ed410c1df42",
-    "size": 192
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_medium_leaves.json",
-    "sha1": "27dba4b6f9b9725c64665cbdba7dce8978678816",
-    "size": 189
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_small_log.json",
-    "sha1": "3fd8d2ce105f1e25d802e2e5464caa5b909f7a93",
-    "size": 188
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_branch.json",
-    "sha1": "fa9e93c316e88b17ef4a27c89536e5ba247094de",
-    "size": 182
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_button.json",
-    "sha1": "5d43c013c95204eb0f16dcf8b98cc652df7ed8d0",
-    "size": 267
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_carpet.json",
-    "sha1": "de71cd91010cc5105ffed29241ffa31d397f23b1",
-    "size": 184
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_crops.json",
-    "sha1": "48cf364f4cf254a03aa31af554f10cd5499ca72a",
-    "size": 180
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_door.json",
-    "sha1": "99ccb5600c57cec4da0c8851ed591b6c2cd7f767",
-    "size": 185
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_envelope.json",
-    "sha1": "62caaec5c1f072a1666ba74392115abf29f245bb",
-    "size": 192
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_fences.json",
-    "sha1": "1a9c041dd96fa0b80c1ebb570a4a4455c70410cb",
-    "size": 187
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_fence_gates.json",
-    "sha1": "1e3ccfb9f56d3333fb4ad08b055eee17af6b860e",
-    "size": 197
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_fern.json",
-    "sha1": "3c93568bfc8d3f22a3baa0f135dc4867eb38d867",
-    "size": 183
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_grass.json",
-    "sha1": "a9dec40612ecc3b22dbdc34cd46501e2855d2cf0",
-    "size": 189
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_log.json",
-    "sha1": "565e73d9ddf7c11f0abeaceecffe4b58498d89bd",
-    "size": 183
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_log_slow.json",
-    "sha1": "e02285942dedcc389541d7001b75e79b60c8c250",
-    "size": 183
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_moss.json",
-    "sha1": "7c9a370430855053fabb34bb745759408b987d01",
-    "size": 267
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_moss_carpet.json",
-    "sha1": "230acc6c735ec64a87affd1ea05d4c95e17ab530",
-    "size": 266
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_planks.json",
-    "sha1": "37dd001b956b938b410c9198d21496b90a799b77",
-    "size": 189
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_pressure_plate.json",
-    "sha1": "40afdb3f575633e4a66276d36c91b865202cead1",
-    "size": 291
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_root.json",
-    "sha1": "e970c352a5034ac1e67038c909aeec484f56737e",
-    "size": 185
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_sail.json",
-    "sha1": "f78c52274c5b3f7b8bd50537328084d887affc4c",
-    "size": 183
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_sail_frame.json",
-    "sha1": "4a065131b611ef40778bb7410b8edff21532bf66",
-    "size": 185
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_slabs.json",
-    "sha1": "d3119a34d13668aae94009521f872bc5d3599ed0",
-    "size": 3622
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_stairs.json",
-    "sha1": "7bad407b8d28c605b5ef619f0f24866c509e9690",
-    "size": 3694
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_stripped_log.json",
-    "sha1": "1b7497d7344030120e242a9ce704f62cac74034e",
-    "size": 201
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_stripped_wood.json",
-    "sha1": "90945f20f43167688d1ae4ce99fa5aacc86c1f81",
-    "size": 203
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_symmetric_sail.json",
-    "sha1": "290fec78761024b8d9fa95bbb8bebd6876732910",
-    "size": 184
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_tall_grass.json",
-    "sha1": "ee5ae6e7437ddd2a7f882bbb0f9ef76b19020c35",
-    "size": 191
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_trapdoor.json",
-    "sha1": "b1b92917d42cb957417593347262a89b8e95924f",
-    "size": 193
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_wood.json",
-    "sha1": "c7e2e98859561d364ad9b0bc93fc34b8f530483c",
-    "size": 185
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_smoldering_wool.json",
-    "sha1": "8266a8f20f15ba4a3cf10d9276e9796aa918ddb6",
-    "size": 181
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_vertical_slab.json",
-    "sha1": "ce2407b787d0443ff0f7ac443d73052fb82cb4b1",
-    "size": 1098
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/burns_to_wall.json",
-    "sha1": "174a3d50965a64b704dcf4d597508e84b0de8030",
-    "size": 4609
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/destroy_in_burn.json",
-    "sha1": "6963e36edbc85e651254268bbe55c280e85ed228",
-    "size": 194
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/fire_resistant.json",
-    "sha1": "0ecb825e0665e8ed4da9647210b1f974abd747c2",
-    "size": 186
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/vanilla_fire_burns_on.json",
-    "sha1": "fc3eeae80320fdad4b1b524785c81c795cf0768a",
-    "size": 192
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/data/burnt/tags/blocks/will_not_burn.json",
-    "sha1": "a8b3f120aed6ac5f019d59a04df6056f71567eae",
-    "size": 192
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/pack.mcmeta",
-    "sha1": "d5bdf399db3c72e2d585fc8227264ab832c1b177",
-    "size": 116
-   },
-   {
-    "path": "config/burnt/mappings_backup/Burnt Block Mappings 1.20.1-20261206-122907/README.txt",
-    "sha1": "998d0a2c45faef31d2d493e3de7e16cf59ed77b6",
-    "size": 5377
-   },
-   {
     "path": "config/burnt_additions.json",
     "sha1": "1d1a9272f3af1e70950ba7f08d6ce7c2634b8af8",
     "size": 943
@@ -855,6 +405,16 @@
     "size": 229
    },
    {
+    "path": "config/chunky/config.json",
+    "sha1": "a8157f2e1e649b891aaccb8ec83d38c84429c82a",
+    "size": 146
+   },
+   {
+    "path": "config/chunky/tasks/minecraft/overworld.properties",
+    "sha1": "1d684f57a6640516bef293d335071df1a3296914",
+    "size": 133
+   },
+   {
     "path": "config/city_profiles/generation_profiles/example_profile.json",
     "sha1": "e7996e16d52d0ef275551a7390b306a7154992a2",
     "size": 1917
@@ -866,13 +426,8 @@
    },
    {
     "path": "config/configured-client.toml",
-    "sha1": "783afd7b670f1e73e58737cc20f66748c745e982",
+    "sha1": "c4b064426a9c637df9d373cd60839250caf1b2a2",
     "size": 93
-   },
-   {
-    "path": "config/connector.json",
-    "sha1": "23753ccb810b4975165448040217d5c5d55a8322",
-    "size": 144
    },
    {
     "path": "config/corgilib/announcement_config.json5",
@@ -885,9 +440,14 @@
     "size": 133
    },
    {
+    "path": "config/crazyphone-client.properties",
+    "sha1": "4c96495aaf5f5974c9f37d08055e73da109e21bc",
+    "size": 1159
+   },
+   {
     "path": "config/crazyphone-common.toml",
-    "sha1": "39b204209cded7d995ac65cae91661c27fd67530",
-    "size": 4694
+    "sha1": "109578c4a7c7bf50d07da60cd0ed3c9cb3f516c7",
+    "size": 5098
    },
    {
     "path": "config/create-client.toml",
@@ -935,9 +495,14 @@
     "size": 2343
    },
    {
+    "path": "config/drippyloadingscreen/early_loading_startup_profile.properties",
+    "sha1": "de037656b1038230f46e6a1503f42fee5997de19",
+    "size": 811
+   },
+   {
     "path": "config/drippyloadingscreen/options.txt",
-    "sha1": "0627525d33a0cac0eca5642721b8b7f64f0ddba5",
-    "size": 2464
+    "sha1": "2421a261aeecd22192157b84e350ee713b32dc43",
+    "size": 4697
    },
    {
     "path": "config/embeddium-fingerprint.json",
@@ -951,17 +516,17 @@
    },
    {
     "path": "config/embeddium-options.json",
-    "sha1": "d03d4ef2f70a1462306bcade74f1722a27dee164",
+    "sha1": "510eadf3fa1ec65a4d13331c498a194a72353653",
     "size": 849
    },
    {
     "path": "config/emf_compat.json",
-    "sha1": "2c16a7aeefb913b0f96fb36c3420b7b78f6df599",
-    "size": 418
+    "sha1": "469bb502582e7c7bc28b75769f9d695c0ada7750",
+    "size": 423
    },
    {
     "path": "config/enhancedcelestials2core/translations-cache/en_us.json",
-    "sha1": "819bcefe5c3398ca246c59ab05a62802be788cff",
+    "sha1": "37b59a631f37aa18ee09ff838e3def5602e52855",
     "size": 236
    },
    {
@@ -971,12 +536,12 @@
    },
    {
     "path": "config/enhancedcelestials2defaultlunarevents/translations-cache/en_us.json",
-    "sha1": "f63d37f37b85c9284eec70b09a17f77d523c6869",
+    "sha1": "4f35a7966cfc17f992dabe5357cc73c7471c3c38",
     "size": 40
    },
    {
     "path": "config/enhancedcelestials2shaders/translations-cache/en_us.json",
-    "sha1": "27b614814f329bd27b45ec7ed238a4e5853f78af",
+    "sha1": "c3086cb997ce75c69056ed009407d0281290546b",
     "size": 40
    },
    {
@@ -1241,13 +806,13 @@
    },
    {
     "path": "config/ezvcsurvival/generalsounds.json",
-    "sha1": "f1baa8210b032f249605f49490a5265d3eb65b99",
-    "size": 581333
+    "sha1": "9fe45552152f01adab4a6a2af3351cc095eec937",
+    "size": 588921
    },
    {
     "path": "config/ezvcsurvival/gunfire.json",
-    "sha1": "1ca099b0b364e52469869ac751bb4de006000dd2",
-    "size": 46585
+    "sha1": "bf60060e876c5787b7ec712391f829ee4abca451",
+    "size": 46682
    },
    {
     "path": "config/ezvcsurvival/sounds.toml",
@@ -1261,8 +826,63 @@
    },
    {
     "path": "config/fabric/indigo-renderer.properties",
-    "sha1": "6f77632fce206b3ee94fa1a018c45d80f2ced71d",
+    "sha1": "805580abe6ef6df501d23db672d583d485b5dffd",
     "size": 291
+   },
+   {
+    "path": "config/fancymenu/assets/buttons/btn_mp.fma",
+    "sha1": "76349dcca0387c42fd24c9af7474e9b6562aa7dc",
+    "size": 26124
+   },
+   {
+    "path": "config/fancymenu/assets/buttons/btn_mp.png",
+    "sha1": "d8a4f2a570a94bd788c59b61fd1bc81315caa8e8",
+    "size": 690
+   },
+   {
+    "path": "config/fancymenu/assets/buttons/btn_opt.fma",
+    "sha1": "796eee2007b4749c00b83cb4bc227927b6686d21",
+    "size": 21878
+   },
+   {
+    "path": "config/fancymenu/assets/buttons/btn_opt.png",
+    "sha1": "24e480813d13df2d043989a5b678b2fd25e9509c",
+    "size": 544
+   },
+   {
+    "path": "config/fancymenu/assets/buttons/btn_quit.fma",
+    "sha1": "d5ee386a427fcd3a6af0b3db2bd47d49e36e96ab",
+    "size": 18541
+   },
+   {
+    "path": "config/fancymenu/assets/buttons/btn_quit.png",
+    "sha1": "8c2d27d26a4341b95401f3644571bf8c617acb1a",
+    "size": 431
+   },
+   {
+    "path": "config/fancymenu/assets/buttons/btn_rl.fma",
+    "sha1": "efdaf616bfc6f0d7838f2310b73fe838d2156b4b",
+    "size": 30056
+   },
+   {
+    "path": "config/fancymenu/assets/buttons/btn_rl.png",
+    "sha1": "09e3eb920e5f09c19989e8982ca89dd9d242463b",
+    "size": 825
+   },
+   {
+    "path": "config/fancymenu/assets/buttons/btn_sp.fma",
+    "sha1": "a268774d44f59b9ba119e2f7f0175f54a36d2ac3",
+    "size": 28526
+   },
+   {
+    "path": "config/fancymenu/assets/buttons/btn_sp.png",
+    "sha1": "a1461a29130208fa35347a780c3c6f94b974cfb7",
+    "size": 779
+   },
+   {
+    "path": "config/fancymenu/assets/fondo_main.mp4",
+    "sha1": "4cca6c2dd562da5b5afdefe616d1a5c9b9dbe64c",
+    "size": 4782892
    },
    {
     "path": "config/fancymenu/assets/loading_background.jpg",
@@ -1270,24 +890,59 @@
     "size": 230462
    },
    {
-    "path": "config/fancymenu/assets/the_cube_zero (1).png",
+    "path": "config/fancymenu/assets/running_load.gif",
+    "sha1": "563e645a749f464a9125f010dcc0d9de76d06869",
+    "size": 233824
+   },
+   {
+    "path": "config/fancymenu/assets/the_cube_studio_early_loading.gif",
+    "sha1": "065917a33b5134a98b306b3d9a5fdd20c0470d8b",
+    "size": 405324
+   },
+   {
+    "path": "config/fancymenu/assets/the_cube_studio_early_loading_new.apng",
+    "sha1": "3a06cfb2ab35f93181308182a1713c4fa6cacc73",
+    "size": 2807444
+   },
+   {
+    "path": "config/fancymenu/assets/the_cube_studio_intro.mp4",
+    "sha1": "6ad9c882199362f30c104f245e34003e745ec880",
+    "size": 714736
+   },
+   {
+    "path": "config/fancymenu/assets/the_cube_studio_logo_transparente.png",
+    "sha1": "1b1ee2f2db9beedcef72ea40d129f274d7708a20",
+    "size": 38846
+   },
+   {
+    "path": "config/fancymenu/assets/the_cube_zero_first.png",
     "sha1": "53d0010a8b6c8df777b0e44ba5c9854c237589af",
     "size": 1388239
    },
    {
-    "path": "config/fancymenu/assets/the_cube_zero.png",
-    "sha1": "2cc7ac4a85b50a1cb1b17da7e1a33643b7218842",
-    "size": 1216509
+    "path": "config/fancymenu/assets/the_cube_zero_second.png",
+    "sha1": "f8d1372ae64a92bf017cac8a70f3e6e093d550bf",
+    "size": 487912
    },
    {
     "path": "config/fancymenu/customizablemenus.txt",
-    "sha1": "ac89850ef71e794f922e5f2454c12268fd8dd339",
-    "size": 99
+    "sha1": "925731467bb2f2c065b1a8c5a356c4f2eb841c34",
+    "size": 219
+   },
+   {
+    "path": "config/fancymenu/customization/de.keksuccino.drippyloadingscreen.forge.earlyloadingeditorscreen_layout.txt",
+    "sha1": "89d2f3e7dd20cbba9092bfcf93756298b8f89f41",
+    "size": 17316
    },
    {
     "path": "config/fancymenu/customization/drippy_loading_overlay_layout.txt",
-    "sha1": "6bc8b6f13487fc001dd0ff7fbaab53c49c062726",
-    "size": 25221
+    "sha1": "30135a18e40628b800fe414907e1515cf771ecbe",
+    "size": 38118
+   },
+   {
+    "path": "config/fancymenu/customization/title_screen_layout.txt",
+    "sha1": "0e24bb83403cc6eef5e6e7bd7ff51c2e1a2860f0",
+    "size": 66078
    },
    {
     "path": "config/fancymenu/custom_gui_screens.txt",
@@ -1295,9 +950,14 @@
     "size": 51
    },
    {
+    "path": "config/fancymenu/drippy_loading_overlay_layout.backup.txt",
+    "sha1": "596ae11e6254164f3cb29bc47ee22c8726103d56",
+    "size": 28497
+   },
+   {
     "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
-    "sha1": "9742c695750766b65f6f5ce6809f65dee0c36fd1",
-    "size": 203
+    "sha1": "adc605cf794120522f34a402a4301baf4e59350d",
+    "size": 197
    },
    {
     "path": "config/fancymenu/legacy_checklist.txt",
@@ -1306,8 +966,18 @@
    },
    {
     "path": "config/fancymenu/options.txt",
-    "sha1": "c123ffdca77e0d2e734d8650dc4ba6a29c7aae2c",
-    "size": 4720
+    "sha1": "f9eb3df377e879009df0fdf324543e4f44aa855e",
+    "size": 4785
+   },
+   {
+    "path": "config/fancymenu/player_entity_corriendo.txt",
+    "sha1": "700697b0912cce90a111994bb88659a8e5bc7da3",
+    "size": 4717
+   },
+   {
+    "path": "config/fancymenu/profile.json",
+    "sha1": "93f54faf10a1e03ca0814b2ae0e380cc8c07004a",
+    "size": 149
    },
    {
     "path": "config/fancymenu/sounds/eas_alarm.ogg",
@@ -1365,6 +1035,16 @@
     "size": 23
    },
    {
+    "path": "config/fancymenu/video_element_controller_metas.json",
+    "sha1": "2a0dc76d2c4621c3872fbf41b0025b53aa802ae3",
+    "size": 130
+   },
+   {
+    "path": "config/farmandcharm.toml",
+    "sha1": "24e1d87666674e5f9d641ac5cba11db019e9d5e1",
+    "size": 4416
+   },
+   {
     "path": "config/farmersdelight-client.toml",
     "sha1": "0837b7da65d2d2b5fe8430ecddae8a97379d8c55",
     "size": 478
@@ -1376,8 +1056,8 @@
    },
    {
     "path": "config/fastchunkgen.toml",
-    "sha1": "3e1d0f54508cd839d8de4dd58097b478249de82f",
-    "size": 8581
+    "sha1": "7a6398b4550c5d535252a0b143304523904b9ddc",
+    "size": 9053
    },
    {
     "path": "config/fastpaintings-common.toml",
@@ -1401,8 +1081,8 @@
    },
    {
     "path": "config/firstaid-client.toml",
-    "sha1": "65c2143a2870f3ac91854efdbdf15e53aa26e3d3",
-    "size": 2169
+    "sha1": "0d640e872f725f3de0738281890d26f2ff729b62",
+    "size": 2175
    },
    {
     "path": "config/firstaid-common.toml",
@@ -1441,13 +1121,28 @@
    },
    {
     "path": "config/handson_delight.properties",
-    "sha1": "1791fe5d0cee13bc8b7f9cd81910e1a76a0e3d86",
-    "size": 3678
+    "sha1": "7a02c469806c814b189742a7b7aa93d6f0d26320",
+    "size": 3838
+   },
+   {
+    "path": "config/handson_letsdo.properties",
+    "sha1": "5aad2e97d4b56a42b1208354991982517caf760f",
+    "size": 3709
+   },
+   {
+    "path": "config/handson_vanilla-book.properties",
+    "sha1": "ce790888a1c7c70c128fb5ace8dc74343963ad39",
+    "size": 179
    },
    {
     "path": "config/handson_vanilla.properties",
     "sha1": "05acdb70de909b70c51fd589dd9b0fa88af74062",
     "size": 1915
+   },
+   {
+    "path": "config/herbalbrews.toml",
+    "sha1": "5ddef69e82cbbc4bb5b5fb1953a35f405137b330",
+    "size": 742
    },
    {
     "path": "config/immediatelyfast.json",
@@ -1463,11 +1158,6 @@
     "path": "config/immersive-weathering-tweaks.properties",
     "sha1": "0c8698636fbc26b63c5dd98a825091b1fbf05510",
     "size": 193
-   },
-   {
-    "path": "config/immersivelanterns-client.toml",
-    "sha1": "40186ef87e8c9cfea60ad62cba0117ac94cd3812",
-    "size": 485
    },
    {
     "path": "config/immersive_weathering-client.toml",
@@ -1501,13 +1191,13 @@
    },
    {
     "path": "config/jade/plugins.json",
-    "sha1": "65737b95582e628942c6c8590751bc92bdd8601f",
-    "size": 1967
+    "sha1": "34e936abd95176720bf4cee19e98d86f9a81a7ed",
+    "size": 1998
    },
    {
     "path": "config/jade/sort-order.json",
-    "sha1": "baaba32545caf2404ddd90a52c464438886f0f9e",
-    "size": 1800
+    "sha1": "582c0ff27866af88a0491ab10f3f66e4e4f1d18b",
+    "size": 1883
    },
    {
     "path": "config/jei/blacklist.json",
@@ -1541,8 +1231,8 @@
    },
    {
     "path": "config/jei/client/ingredient-list-mod-sort-order.ini",
-    "sha1": "97f4632fd1a91da4ad7275656d7628a96830d746",
-    "size": 1240
+    "sha1": "4102182d31d8ca15d8951c55f1aa4251a42e4fcb",
+    "size": 1383
    },
    {
     "path": "config/jei/client/ingredient-list-type-sort-order.ini",
@@ -1551,8 +1241,8 @@
    },
    {
     "path": "config/jei/client/recipe-category-sort-order.ini",
-    "sha1": "690ec8fac5aece55093e1cc18b8df73256041832",
-    "size": 2308
+    "sha1": "fec508259ee00d78438a3b2ec636d9fd179f259b",
+    "size": 2627
    },
    {
     "path": "config/jei/server/world/default/jei-server.ini",
@@ -1571,8 +1261,8 @@
    },
    {
     "path": "config/jei/world/local/C/lookupHistory.ini",
-    "sha1": "5c04b4bbcdd6186ba06c664e9fecea627643b83c",
-    "size": 88
+    "sha1": "92af720da0d91245e31b855fdcf7241bb6601e23",
+    "size": 304
    },
    {
     "path": "config/jei/world/local/D/lookupHistory.ini",
@@ -1580,9 +1270,14 @@
     "size": 279
    },
    {
+    "path": "config/jei/world/local/E/bookmarks.json",
+    "sha1": "ad9f7e6f95c9b65d64be53a928a3748674ce2d9d",
+    "size": 102
+   },
+   {
     "path": "config/jei/world/local/E/lookupHistory.ini",
-    "sha1": "935031a4ffe6891ae94e0ae730a76b3d93736d05",
-    "size": 245
+    "sha1": "b80ff5804aed24553830d4592c0f1020447d906a",
+    "size": 409
    },
    {
     "path": "config/jei/world/local/G/lookupHistory.ini",
@@ -1598,11 +1293,6 @@
     "path": "config/jei/world/local/N/lookupHistory.ini",
     "sha1": "8272c330da857bf519f9e070a74280903479625c",
     "size": 93
-   },
-   {
-    "path": "config/jei_plus_plus-client.toml",
-    "sha1": "2bf25e5adb271e33a93c11bb9b083e4fc6c400e3",
-    "size": 2475
    },
    {
     "path": "config/jeremyseqsdamageindicators.toml",
@@ -1646,8 +1336,8 @@
    },
    {
     "path": "config/lc2h/lc2h_config.json",
-    "sha1": "98dc7405e07bda9cc7f9f518dd1fc0a118acdf65",
-    "size": 4828
+    "sha1": "7d4f3afdbfd825bd035ab80545c8a82975f63613",
+    "size": 4829
    },
    {
     "path": "config/lcprofilefetch/imported.marker",
@@ -1660,9 +1350,9 @@
     "size": 540
    },
    {
-    "path": "config/lightspeed-common.toml",
-    "sha1": "0c2c37c1ab5285c34c7ca25712541596d4d0eef9",
-    "size": 1533
+    "path": "config/libtooltips-client.toml",
+    "sha1": "f380c40587c0e2531391eefda3ad7c1f6c7381fb",
+    "size": 158
    },
    {
     "path": "config/lootr-client.toml",
@@ -1681,7 +1371,7 @@
    },
    {
     "path": "config/lostcities/common.toml",
-    "sha1": "acb5c08fc1fea1ee79dc986dafd902ffd9892351",
+    "sha1": "29a33a7edeef5086d9248cc53166fba3ae3fd76e",
     "size": 663
    },
    {
@@ -1721,8 +1411,8 @@
    },
    {
     "path": "config/lostcities/profiles/citie_modded.json",
-    "sha1": "208c050b5e247a621557a4ce7387c8daa39164da",
-    "size": 4427
+    "sha1": "00f6bfffff75df16bc96a891a9994c4b333031e6",
+    "size": 4426
    },
    {
     "path": "config/lostcities/profiles/default.json",
@@ -1785,21 +1475,6 @@
     "size": 167
    },
    {
-    "path": "config/luremod-common.toml",
-    "sha1": "059cedeb08c659f1c5f21019efb9e86b822374d6",
-    "size": 23217
-   },
-   {
-    "path": "config/map_atlases-client.toml",
-    "sha1": "323f4393b7d2d73b84809daae593311dece7fb22",
-    "size": 5171
-   },
-   {
-    "path": "config/map_atlases-common.toml",
-    "sha1": "3a26a97fc9a1ee51bdf411ec852ac134301f7578",
-    "size": 2210
-   },
-   {
     "path": "config/mezz_config/client/default/settings.ini",
     "sha1": "37c6c10d605efbf78119e1fea0d6d0b06ba9ca77",
     "size": 1452
@@ -1821,8 +1496,8 @@
    },
    {
     "path": "config/mobamputation-common.toml",
-    "sha1": "0a3fe3e57b3230215040dc2cc108a213975e4bdd",
-    "size": 1616
+    "sha1": "56a9b1246bcd611f07ac246a1e03f700cdd1536c",
+    "size": 1617
    },
    {
     "path": "config/modernfix-common.toml",
@@ -1831,8 +1506,8 @@
    },
    {
     "path": "config/modernfix-mixins.properties",
-    "sha1": "0ca2c1ab83fc2d5b8b383f3ba0db1309941ea078",
-    "size": 6662
+    "sha1": "de229ec5b0c882ccc3d65636f14792f5b1302d21",
+    "size": 6944
    },
    {
     "path": "config/moonlight-client.toml",
@@ -1881,17 +1556,52 @@
    },
    {
     "path": "config/no_dimension-common.toml",
-    "sha1": "51a30c507d4b07ae27a301ee19c61e94a025ca1e",
-    "size": 259
+    "sha1": "fc3b8ded51299ac3d52c4642c7277562fe931818",
+    "size": 302
    },
    {
     "path": "config/obscuria/loot_journal-client.toml",
-    "sha1": "c57c533ca58a284d77bd0b75ac55e8686cc9bcd8",
+    "sha1": "d714fb10b3ca2db3c0216d48e8ef4deed78632dd",
     "size": 5486
    },
    {
+    "path": "config/obscuria/loot_journal-themes/loot_journal-bedrock.json",
+    "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f",
+    "size": 2
+   },
+   {
+    "path": "config/obscuria/loot_journal-themes/loot_journal-classic.json",
+    "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f",
+    "size": 2
+   },
+   {
+    "path": "config/obscuria/loot_journal-themes/loot_journal-contrast.json",
+    "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f",
+    "size": 2
+   },
+   {
+    "path": "config/obscuria/loot_journal-themes/loot_journal-dungeons.json",
+    "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f",
+    "size": 2
+   },
+   {
+    "path": "config/obscuria/loot_journal-themes/loot_journal-java.json",
+    "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f",
+    "size": 2
+   },
+   {
+    "path": "config/obscuria/loot_journal-themes/loot_journal-minimal.json",
+    "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f",
+    "size": 2
+   },
+   {
+    "path": "config/obscuria/loot_journal-themes/loot_journal-tooltip.json",
+    "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f",
+    "size": 2
+   },
+   {
     "path": "config/oculus.properties",
-    "sha1": "1be1912ae16bf106db960b283435917f05ee1908",
+    "sha1": "98d5d14349f5dad154263edd9030998b6c615871",
     "size": 270
    },
    {
@@ -1903,6 +1613,16 @@
     "path": "config/Outbreak_Mob_Stats.toml",
     "sha1": "16372a89f38c93656d2cf9868fc801d6b157d47b",
     "size": 7475
+   },
+   {
+    "path": "config/paxi/cube-structure-fix_respaldo.zip",
+    "sha1": "3c4a2c1a6c4387d2cd62b8dd46b21dc814891ef5",
+    "size": 66438
+   },
+   {
+    "path": "config/paxi/datapacks/cube-structure-fix.zip",
+    "sha1": "2c9b08ea488f3b7bb572750e26769688f7b7560f",
+    "size": 8714
    },
    {
     "path": "config/paxi/datapack_load_order.json",
@@ -1993,6 +1713,11 @@
     "path": "config/presencefootsteps/userconfig.json",
     "sha1": "796807ffbe5dadcb52bb925079895c166db21973",
     "size": 250
+   },
+   {
+    "path": "config/profet_settings/menu.json",
+    "sha1": "3aa40ae7801de53501fab37cac7a07714811fc01",
+    "size": 25
    },
    {
     "path": "config/projectvibrantjourneys/biomesoplenty/acacia_trees.json",
@@ -2296,8 +2021,8 @@
    },
    {
     "path": "config/radiotowers-common.toml",
-    "sha1": "0a7c983465a9e9206fbb3459b85eb5cbcb6e7af7",
-    "size": 6495
+    "sha1": "58576c57c1a7df842b4bd055a168c9aa4ba02c24",
+    "size": 6496
    },
    {
     "path": "config/RadioTowersAndAirDrops.toml",
@@ -2306,8 +2031,8 @@
    },
    {
     "path": "config/ragdollified/ragdollified-client.toml",
-    "sha1": "1c19f541d12bdc8d054d5e7ec4f71f5a81d58728",
-    "size": 2263
+    "sha1": "d0e25400256a222124789841fb30f91e601997b3",
+    "size": 2264
    },
    {
     "path": "config/ragdollified/ragdollified-common.toml",
@@ -2365,9 +2090,9 @@
     "size": 374
    },
    {
-    "path": "config/saturn-optimizations.toml",
-    "sha1": "17fb4fe9d04bcbe01b3a569885c510bf5168cc7e",
-    "size": 445
+    "path": "config/selling_bin-client.toml",
+    "sha1": "967cbba10b98ff3b8f8a5ac42d5389f5d2b85d7e",
+    "size": 133
    },
    {
     "path": "config/sereneseasons/fertility.toml",
@@ -2411,8 +2136,8 @@
    },
    {
     "path": "config/serilum/starterkit/kits/Default.txt",
-    "sha1": "f0c69bd85dbb1dad319fa9e9f28e89cc80c199ca",
-    "size": 715
+    "sha1": "07aca04906b99609d1fe7cfc4e85f75fedacce2c",
+    "size": 951
    },
    {
     "path": "config/serilum/starterkit/kits/inactive/Archer.txt",
@@ -2451,8 +2176,8 @@
    },
    {
     "path": "config/sodium-extra-options.json",
-    "sha1": "d44e6b38e964dd3a5f07a12243bc95d5fa2f4601",
-    "size": 1498
+    "sha1": "71bdd41387650eb82a6a97368c8bf37543e9487b",
+    "size": 1497
    },
    {
     "path": "config/sodium-extra.properties",
@@ -2461,7 +2186,7 @@
    },
    {
     "path": "config/sodiumdynamiclights-client.toml",
-    "sha1": "ed9f1409ccd1ef8331a8e32e0089bcdbb52259aa",
+    "sha1": "67853fa9c0e230343e4d7d4af67124f65c37f3c0",
     "size": 655
    },
    {
@@ -2476,8 +2201,8 @@
    },
    {
     "path": "config/sophisticatedcore-common.toml",
-    "sha1": "2aa0e9b7c7c7f72865a5bd9eb0f08336c80d77a2",
-    "size": 3988
+    "sha1": "ba3d9960f681e7af2bdaf7b4367544d5a82ad0c6",
+    "size": 4036
    },
    {
     "path": "config/sounds/chat.json",
@@ -2516,18 +2241,23 @@
    },
    {
     "path": "config/sound_physics_remastered/soundphysics.properties",
-    "sha1": "d28f5f62aebcbe96ce0ad333b8cb8298776d20f8",
-    "size": 5104
+    "sha1": "04bc3ab3f87e3695d31e18e6aabc59132be99ae4",
+    "size": 5102
    },
    {
     "path": "config/sound_physics_remastered/sound_rates.properties",
-    "sha1": "88478153955415693385331fb7d0772db7cb0841",
-    "size": 114463
+    "sha1": "911170242ac4ee53f3a91b2cc7b7b4b01a1decf5",
+    "size": 116098
    },
    {
-    "path": "config/sparsestructures.json5",
-    "sha1": "6ff0f22d9a905243da27003b9ec6b46c426615d3",
-    "size": 1903
+    "path": "config/spark/activity.json",
+    "sha1": "fe9f09cb1da36235607d8c20f88470ac41e80251",
+    "size": 282
+   },
+   {
+    "path": "config/spark/config.json",
+    "sha1": "33b6644f61573b11848cde9419529737418e0207",
+    "size": 117
    },
    {
     "path": "config/sporeconfig.toml",
@@ -2540,29 +2270,19 @@
     "size": 19625
    },
    {
+    "path": "config/starcatcher-client.toml",
+    "sha1": "b35f40c19f7bed4e368c06caba297f6127affb0c",
+    "size": 1664
+   },
+   {
     "path": "config/structureessentials.json",
-    "sha1": "e90869eb308ec1d6c4a7ba572c10e16f3cbc8e19",
-    "size": 3935
+    "sha1": "d134b9a356ffd930336b2a5f1df7ab88ffe3d079",
+    "size": 4316
    },
    {
     "path": "config/structure_layout_optimizer.jsonc",
     "sha1": "74f29fbbd41cf6ebc835ce6b20af6caa1774a032",
     "size": 938
-   },
-   {
-    "path": "config/structurify/structurify_backup_2026-11-12_00-59-23.json",
-    "sha1": "9b88671110106c9d35395ebaaa6ace99679a83ec",
-    "size": 327
-   },
-   {
-    "path": "config/structurify/structurify_backup_2026-11-13_13-03-07.json",
-    "sha1": "35c680cc40a899d1849205e91f732edd1630433f",
-    "size": 352
-   },
-   {
-    "path": "config/structurify/structurify_backup_2026-11-13_13-37-47.json",
-    "sha1": "4bb68a770d12592a156c67ef5bfb5d29447405a7",
-    "size": 438
    },
    {
     "path": "config/structurify/structurify_backup_2026-11-13_14-28-19.json",
@@ -2575,39 +2295,29 @@
     "size": 438
    },
    {
-    "path": "config/structurify.json",
+    "path": "config/structurify/structurify_backup_2026-12-08_19-06-23.json",
     "sha1": "98d51f1e0fdb093996ef465a514422217aa7c720",
     "size": 438
    },
    {
-    "path": "config/subtle_effects/blocks.toml",
-    "sha1": "0ab6bcb83bb31b75e3323202983cf9a1f45753ef",
-    "size": 4419
+    "path": "config/structurify/structurify_backup_2026-12-08_19-11-33.json",
+    "sha1": "9cf97006ac205b3a5744b86372a852500ee43fc5",
+    "size": 517
    },
    {
-    "path": "config/subtle_effects/entities.toml",
-    "sha1": "d040268bca0c3b65e2d991cc3fb6860d91a30222",
-    "size": 4259
+    "path": "config/structurify/structurify_backup_2026-12-08_19-11-57.json",
+    "sha1": "753fb41361a16d0e03c5b31f32c944aadb4e0adc",
+    "size": 438
    },
    {
-    "path": "config/subtle_effects/environment.toml",
-    "sha1": "abed3f65bc84d9e2216a8e78732b9d7128cb4c65",
-    "size": 2497
-   },
-   {
-    "path": "config/subtle_effects/general.toml",
-    "sha1": "3e31e3aff40221e2a48d999da1b248d2954d1dba",
-    "size": 1255
-   },
-   {
-    "path": "config/subtle_effects/items.toml",
-    "sha1": "4349fb79c832548c599bfa4c1849382eb7c460e5",
-    "size": 1088
+    "path": "config/structurify.json",
+    "sha1": "7412b00af0db69f3e1095b68c3b9f79e23146888",
+    "size": 1040
    },
    {
     "path": "config/superbwarfare-client.toml",
-    "sha1": "ffa2b9aa06bc4b1da847b5204e2b85459b805f33",
-    "size": 3773
+    "sha1": "0bc598c11db8c384c4d921f2e1519d481b839f9d",
+    "size": 4229
    },
    {
     "path": "config/superbwarfare-common.toml",
@@ -2616,8 +2326,8 @@
    },
    {
     "path": "config/tacz-client.toml",
-    "sha1": "491b0062cd634fabe02e7e479165bdd835bc33fe",
-    "size": 6076
+    "sha1": "8c2fdccccf60d6d6d1b7bb62d116559aafd5e961",
+    "size": 5639
    },
    {
     "path": "config/tacz-common.toml",
@@ -2650,6 +2360,11 @@
     "size": 213
    },
    {
+    "path": "config/tinymultiblocklib-client.toml",
+    "sha1": "cabeaeff28021e6712e60e68ba6727f9e5d1da7c",
+    "size": 330
+   },
+   {
     "path": "config/tips.json",
     "sha1": "0a389541fb7ce14df996116df1acce5cbca8768a",
     "size": 274
@@ -2668,6 +2383,11 @@
     "path": "config/trashslot-common.toml",
     "sha1": "91ff5f5508cbe930d5a3a6ee40f5e97f7d38bbd4",
     "size": 754
+   },
+   {
+    "path": "config/travelers_lantern.json",
+    "sha1": "c1d2144b9a9b5a9a3696f1f8e59adb06b8ae5be8",
+    "size": 277
    },
    {
     "path": "config/trender.json",
@@ -2711,7 +2431,7 @@
    },
    {
     "path": "config/voicechat/voicechat-client.properties",
-    "sha1": "091bc6d302677de6ec5fd84b8a3797d2611b32de",
+    "sha1": "61ef2face077dcd08f35282db2995e895a2891f4",
     "size": 5061
    },
    {
@@ -2725,49 +2445,14 @@
     "size": 94
    },
    {
-    "path": "config/xaero/lib/client.cfg",
-    "sha1": "45cccfb3eb8a7a784bd4c29539e5558445f90bcf",
-    "size": 26
+    "path": "config/waterconfig.toml",
+    "sha1": "cf332c3007cd0a708868dea011847559ea90ead6",
+    "size": 677
    },
    {
-    "path": "config/xaero/lib/common.cfg",
-    "sha1": "8ae8d6ea0330bec2c0db28b109a12443708f1e7b",
-    "size": 236
-   },
-   {
-    "path": "config/xaero/lib/profiles/default.cfg",
-    "sha1": "253bac0f5181c8db8e488832c46a8d40018650cf",
-    "size": 121
-   },
-   {
-    "path": "config/xaero/lib/server_profiles/default.cfg",
-    "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2",
-    "size": 75
-   },
-   {
-    "path": "config/xaero/world-map/client.cfg",
-    "sha1": "27b70648a1bccd0561ae94c0a1a978f283893dea",
-    "size": 521
-   },
-   {
-    "path": "config/xaero/world-map/common.cfg",
-    "sha1": "c3c64f24c8d33940264147473e4a1c8ba5c219ff",
-    "size": 141
-   },
-   {
-    "path": "config/xaero/world-map/profiles/default.cfg",
-    "sha1": "2f1680b1a14bf8cc756c5911c9b9f90e119a365e",
-    "size": 1619
-   },
-   {
-    "path": "config/xaero/world-map/server_profiles/default.cfg",
-    "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2",
-    "size": 75
-   },
-   {
-    "path": "config/xaeropatreon.txt",
-    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-    "size": 0
+    "path": "config/watermedia.toml",
+    "sha1": "30ccf030c4320451acde8772a7627492a6ee9672",
+    "size": 9599
    },
    {
     "path": "config/yacl.json5",
@@ -2836,8 +2521,8 @@
    },
    {
     "path": "diorama/config.json",
-    "sha1": "e0912fdbba4eecbd54e2f454eaca8917991e1d7e",
-    "size": 2159,
+    "sha1": "f58fcee5b6e3b3a5fc9d1eb73b0ec61904ed1d98",
+    "size": 2264,
     "seed": true
    },
    {
@@ -2891,6 +2576,16 @@
     "size": 664772
    },
    {
+    "path": "mods/architectury-9.2.14-forge.jar",
+    "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4",
+    "size": 580602
+   },
+   {
+    "path": "mods/async-locator-forge-1.20-1.3.0.jar",
+    "sha1": "fa8e3d65644e5bf1ea62f1ba3c94b0982dfb7357",
+    "size": 264951
+   },
+   {
     "path": "mods/Attract-To-Chat-1.20.1-Forge-2.1.3.jar",
     "sha1": "48fab718495c65ee16f3d0cbedaba029fb139af2",
     "size": 244207
@@ -2916,9 +2611,9 @@
     "size": 54818
    },
    {
-    "path": "mods/berezka_api-1.2.9.7.1-forge-1.20.1.jar",
-    "sha1": "a1d50b71bb290c6734d4608bdb80e359bebcc71d",
-    "size": 192349
+    "path": "mods/berezka_api-1.2.9.8-forge-1.20.1.jar",
+    "sha1": "ca6d57c881bc794708818df07dec6a3dd8d3ab83",
+    "size": 192542
    },
    {
     "path": "mods/berezka_api_for_abandoned_urban-1.1.1-forge-1.20.1.jar",
@@ -3056,9 +2751,9 @@
     "size": 245644
    },
    {
-    "path": "mods/crazyphone-1.8.0-beta.6.jar",
-    "sha1": "d9dd369f80631cd56819a9669c0a7a9a431455c5",
-    "size": 1375209
+    "path": "mods/crazyphone-1.8.2.jar",
+    "sha1": "719f7c26dfa583490da0ddbb1ad99a17a3a84952",
+    "size": 1662475
    },
    {
     "path": "mods/create-1.20.1-6.0.8.jar",
@@ -3096,14 +2791,14 @@
     "size": 117737
    },
    {
-    "path": "mods/diegesis-forge-1.20.1-1.0.0-beta.21.jar",
-    "sha1": "50f9860ff5942a36905fedd39ae4dabecf60d71b",
-    "size": 1428305
+    "path": "mods/diegesis-forge-1.20.1-1.0.0-beta.22.jar",
+    "sha1": "28cbae14a83e53d4872f54f6eaa1c237967f5af3",
+    "size": 1440077
    },
    {
-    "path": "mods/diorama-0.12.0-forge-1.20.1.jar",
-    "sha1": "47274a390179ba59bdfd298a58e8644eee74848e",
-    "size": 2487342
+    "path": "mods/diorama-0.13.0-forge-1.20.1.jar",
+    "sha1": "6b46514253a48c78bbfdc183e89d6bb4683f418d",
+    "size": 2628648
    },
    {
     "path": "mods/doomsday_decoration-forge-1.20.1-1.2.2.jar",
@@ -3126,9 +2821,14 @@
     "size": 77882
    },
    {
-    "path": "mods/drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar",
-    "sha1": "a33d48809db8a2f1eb3667fe140d7a4104d80dca",
-    "size": 281881
+    "path": "mods/drippyloadingscreen-earlywindow_forge_3.2.0_MC_1.20.1.jar",
+    "sha1": "a6e1039317a0ceb5eb94cb0cd79a93fa1cef0894",
+    "size": 245192
+   },
+   {
+    "path": "mods/drippyloadingscreen_forge_3.2.0_MC_1.20.1.jar",
+    "sha1": "3139689f7cf420a47422ad1d39a4d058fd836c52",
+    "size": 465649
    },
    {
     "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
@@ -3221,9 +2921,19 @@
     "size": 108678
    },
    {
-    "path": "mods/fancymenu_forge_3.11.0_MC_1.20.1.jar",
-    "sha1": "cf118071ac1aace8f032b14c99a83c175f5a3ea5",
-    "size": 38125824
+    "path": "mods/fancy-entity-renderer-forge-1.20.1-0.4.6.jar",
+    "sha1": "7db90d40e02ff55489f1da1d564c007f4dd0955f",
+    "size": 422043
+   },
+   {
+    "path": "mods/fancymenu_forge_3.11.1_MC_1.20.1.jar",
+    "sha1": "844c908fe88ad88fc320c146a5d474612f72ee6f",
+    "size": 38096861
+   },
+   {
+    "path": "mods/fancytabsections-6.3-FORGE-1.20.1.jar",
+    "sha1": "ba57a228b4dc4b0cb1d52d801dd9092de9bfc96d",
+    "size": 92087
    },
    {
     "path": "mods/FarmersDelight-1.20.1-1.3.4.jar",
@@ -3231,9 +2941,9 @@
     "size": 3311051
    },
    {
-    "path": "mods/fastchunkgen-0.47-all.jar",
-    "sha1": "6b86f76e46b983cd4fbf7ae7ba4b2346465a2f63",
-    "size": 1427265
+    "path": "mods/fastchunkgen-0.48-all.jar",
+    "sha1": "268ee246868db0fa3d51a3e67d83f284870903f3",
+    "size": 1476199
    },
    {
     "path": "mods/FastItemFrames-v20.1.5-1.20.1-Forge.jar",
@@ -3266,9 +2976,9 @@
     "size": 450159
    },
    {
-    "path": "mods/fragmentum-5.5.0-1.20.1-forge.jar",
-    "sha1": "699cd973225dd837acb5be48422c15b7ba86d234",
-    "size": 8852275
+    "path": "mods/fragmentum-5.6.0-1.20.1-forge.jar",
+    "sha1": "805bfa2440af5efd09bdb5396da3002f780a5e52",
+    "size": 8855301
    },
    {
     "path": "mods/framework-forge-1.20.1-0.8.0.jar",
@@ -3296,9 +3006,9 @@
     "size": 16338
    },
    {
-    "path": "mods/geckolib-forge-1.20.1-4.8.4.jar",
-    "sha1": "81982cc287f80ffabb2fd36d22cc95e4255c739d",
-    "size": 1038209
+    "path": "mods/geckolib-forge-1.20.1-4.8.jar",
+    "sha1": "e7e7dac15b5e180987b9bd3ebc865193e4682279",
+    "size": 1039409
    },
    {
     "path": "mods/GlitchCore-forge-1.20.1-0.0.1.1.jar",
@@ -3321,14 +3031,29 @@
     "size": 5550452
    },
    {
-    "path": "mods/handson_delight-forge-1.20.1-1.7.1.jar",
-    "sha1": "2962f8afb818da3b5cdade43ca8439fb5edc7ecb",
-    "size": 1661971
+    "path": "mods/handson_delight-forge-1.20.1-1.8.0.jar",
+    "sha1": "a077ef4e44b4ade283215187eb358dbbff2c5c36",
+    "size": 1735738
    },
    {
-    "path": "mods/handson_vanilla-forge-1.20.1-1.2.7.jar",
-    "sha1": "2522aa2ceb2b84f01dfb0f2dc94388d218fbbd90",
-    "size": 670186
+    "path": "mods/handson_fishing-forge-1.20.1-1.1.1.jar",
+    "sha1": "56ecaa68d5b15694ea3059893051c407614c870d",
+    "size": 1273482
+   },
+   {
+    "path": "mods/handson_furniture-forge-1.20.1-1.3.0.jar",
+    "sha1": "8f910715919dc10f4737fa05af739ef454e622b6",
+    "size": 450984
+   },
+   {
+    "path": "mods/handson_letsdo-forge-1.20.1-1.3.0.jar",
+    "sha1": "b045a26b738acedb9072b80ebedf3018afbda720",
+    "size": 1238444
+   },
+   {
+    "path": "mods/handson_vanilla-forge-1.20.1-1.2.8.jar",
+    "sha1": "8e89a7f9d5e1090639f2118693f7f5ed6b43edcc",
+    "size": 675051
    },
    {
     "path": "mods/horror_element_mod-1.6.3-forge-1.20.1.jar",
@@ -3406,9 +3131,19 @@
     "size": 13298
    },
    {
-    "path": "mods/lightspeed-1.20.1-2.0.5+hotfix.jar",
-    "sha1": "1139ff6a85bed5066df229766cdd5d36f03d9123",
-    "size": 910386
+    "path": "mods/letsdo-farm_and_charm-forge-1.0.14.jar",
+    "sha1": "4db017c18fff8356e1aa5f0e9c683f1af30bec2b",
+    "size": 2328624
+   },
+   {
+    "path": "mods/letsdo-herbalbrews-forge-1.0.12.jar",
+    "sha1": "3de7feb383868a0db45351580d6ef5b05b776f16",
+    "size": 735868
+   },
+   {
+    "path": "mods/libtooltips-2.3.2-FORGE-1.20.1.jar",
+    "sha1": "446c8e26b37c6d6151bf5f21dd2bca7bf53a216b",
+    "size": 82621
    },
    {
     "path": "mods/lootr-forge-1.20-0.7.35.94.jar",
@@ -3466,19 +3201,14 @@
     "size": 174514
    },
    {
-    "path": "mods/minevegas-casino-neoforge-1.20.1-1.1.2.jar",
-    "sha1": "a79ea858940e47e0142aa8204c0b9f8ce47c1b6d",
-    "size": 27163579
-   },
-   {
     "path": "mods/mobamputationforge-1.20.1-1.2.0.jar",
     "sha1": "c2ace9119714880618502b813d1abc2c2155ed97",
     "size": 114563
    },
    {
-    "path": "mods/modernfix-forge-5.27.88+mc1.20.1.jar",
-    "sha1": "c550424a1a5435dfc838672e1df61289717cb2cc",
-    "size": 1009661
+    "path": "mods/modernfix-forge-5.28.9-mc1.20.1.jar",
+    "sha1": "3bc9424f39067142bea6852c33cd6e88d8e9adf9",
+    "size": 1045690
    },
    {
     "path": "mods/moonlight-1.20-2.16.39-forge.jar",
@@ -3661,14 +3391,14 @@
     "size": 6052841
    },
    {
-    "path": "mods/saturn-mc1.20.1-0.1.3.jar",
-    "sha1": "ad93f99d46714c46aaa6a4409aeca506e9fcac99",
-    "size": 92319
-   },
-   {
     "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
     "sha1": "ed5a23ec30c90fd06b3f1d8140614028e1fafaee",
     "size": 77732
+   },
+   {
+    "path": "mods/selling_bin-1.4.3-FORGE-1.20.1.jar",
+    "sha1": "c35be092a9bc4e06933cd78835935722c1636639",
+    "size": 2001711
    },
    {
     "path": "mods/SereneSeasons-forge-1.20.1-9.1.0.3.jar",
@@ -3686,11 +3416,6 @@
     "size": 362338
    },
    {
-    "path": "mods/smoothboot(reloaded)-mc1.20.1-0.0.4.jar",
-    "sha1": "3fd79132dba444bd109b5de4ad75dee06a48e130",
-    "size": 41044
-   },
-   {
     "path": "mods/snassets_particles-1.0.3.jar",
     "sha1": "7772b84cecb4d8dac838738d0de9a7b3b1fc2677",
     "size": 576732
@@ -3706,14 +3431,14 @@
     "size": 443978
    },
    {
-    "path": "mods/sophisticatedbackpacks-1.20.1-3.26.22.2264.jar",
-    "sha1": "0942539932930b2f3ccf2e42cdbe5aad6dd1a7fd",
-    "size": 1240374
+    "path": "mods/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar",
+    "sha1": "c1071f9dd521a9b6bfcdf99cdbb202433d586040",
+    "size": 1350435
    },
    {
-    "path": "mods/sophisticatedcore-1.20.1-1.5.41.2500.jar",
-    "sha1": "dd2a903250c5d7fd8f5ef5a0ca83babf27303bb6",
-    "size": 1786223
+    "path": "mods/sophisticatedcore-1.20.1-1.5.44.2519.jar",
+    "sha1": "c58f55f622bb9a03b0d03288fb86ceb63b65b1ed",
+    "size": 1810715
    },
    {
     "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
@@ -3726,9 +3451,24 @@
     "size": 10974911
    },
    {
+    "path": "mods/spark-1.10.53-forge.jar",
+    "sha1": "231fb325368c0660954f47bfb03493f5246fa4d1",
+    "size": 3114590
+   },
+   {
     "path": "mods/spore_1.20.1_2.2.0j.jar",
     "sha1": "d52e5d362e42e30bbfe05106ca8bf93b46729f37",
     "size": 116439461
+   },
+   {
+    "path": "mods/starcatcher-3.3.10-FORGE-1.20.1.jar",
+    "sha1": "bbb9a7154bcdf65d57d52ed17e9c44e2fdd9f105",
+    "size": 6896692
+   },
+   {
+    "path": "mods/starcatcher_delight-3.2.1-FORGE-1.20.1.jar",
+    "sha1": "528a01a06034d9ea9cd60ddef9f6f5744e4bb799",
+    "size": 892523
    },
    {
     "path": "mods/starterkit-1.20.1-9.0.jar",
@@ -3736,9 +3476,9 @@
     "size": 208803
    },
    {
-    "path": "mods/structureessentials-1.20.1-5.1.jar",
-    "sha1": "a902167c4c3009d7271f60708b9f29f5d6a9a4ca",
-    "size": 63216
+    "path": "mods/structureessentials-1.20.1-5.2.jar",
+    "sha1": "d569b96921dc09b7e291453d9b033e4fb11616ed",
+    "size": 64881
    },
    {
     "path": "mods/structure_layout_optimizer-forge-1.0.12.jar",
@@ -3751,9 +3491,9 @@
     "size": 726725
    },
    {
-    "path": "mods/superbwarfare-0.8.9-final-mc1.20.1-6effe4385-all.jar",
-    "sha1": "3869bd1b156a8eb4db3e1b655ca4705f77be2558",
-    "size": 31691008
+    "path": "mods/superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all.jar",
+    "sha1": "9e77ea098c2eb752894cd945f37cc7c57bafe766",
+    "size": 42118965
    },
    {
     "path": "mods/survival_instinct-1.0.2-forge-1.20.1.jar",
@@ -3766,9 +3506,9 @@
     "size": 865639
    },
    {
-    "path": "mods/tacz-forge-1.20.1-1.2.0-hotfix.jar",
-    "sha1": "32af2ec6ca6d30678e29fa8e632c35123a2971ac",
-    "size": 68740249
+    "path": "mods/tacz-forge-1.20.1-1.2.0.jar",
+    "sha1": "0b91b2d09f724cdf412da93370cd57d311e78e67",
+    "size": 69001578
    },
    {
     "path": "mods/tacznpcs-2.1.0-1.20.1.jar",
@@ -3811,6 +3551,11 @@
     "size": 117983
    },
    {
+    "path": "mods/travelers_lantern-0.4.13-1.20.1-forge.jar",
+    "sha1": "f48492c65d9e2157dc534df9cfff5e28177685b7",
+    "size": 639359
+   },
+   {
     "path": "mods/txnilib-forge-1.0.24-1.20.1.jar",
     "sha1": "a1e16b7d61f0f16a162d429ee1eab9b4e3eeb9ef",
     "size": 3743339
@@ -3846,6 +3591,16 @@
     "size": 805306
    },
    {
+    "path": "mods/watermedia-3.0.4.jar",
+    "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
+    "size": 3481766
+   },
+   {
+    "path": "mods/watermedia_binaries-3.0.4.jar",
+    "sha1": "351b4a0af4f304da9607ad8fa8a1421dd6047536",
+    "size": 152516392
+   },
+   {
     "path": "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
     "sha1": "644731e321c53a35a0b3177a3cc6347fe38002f4",
     "size": 1105891
@@ -3861,9 +3616,9 @@
     "size": 370524
    },
    {
-    "path": "mods/zarith-forge-1.20.1-0.3.0.jar",
-    "sha1": "2ff42d7256e611b0b45f7dca8e5c62e162947ee2",
-    "size": 11867061
+    "path": "mods/zarith-forge-1.20.1-0.4.0.jar",
+    "sha1": "a0f913ada582c41cc686ae4d8e3398423b83208c",
+    "size": 12099151
    },
    {
     "path": "mods/Zombie Extreme 1.20.1 0.2.6.5.jar",
@@ -3871,9 +3626,9 @@
     "size": 8076306
    },
    {
-    "path": "mods/zombieapocalypseaddon-forge-1.20.1-1.15.0.jar",
-    "sha1": "a201f7cc2d3088b2971141854bf8205fbc42c41c",
-    "size": 369025
+    "path": "mods/zombieapocalypseaddon-forge-1.20.1-1.15.1.jar",
+    "sha1": "e510f364a18d90569792dd226f24e83e6be60c1d",
+    "size": 377616
    },
    {
     "path": "mods/zombieawareness-1.20.1-1.13.1.jar",
