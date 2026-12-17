@@ -4473,7 +4473,8 @@
   "bannerX": 47,
   "bannerY": 22,
   "bannerZoom": 100,
-  "bannerFit": "cover"
+  "bannerFit": "cover",
+  "ramRec": 5
  },
  {
   "id": "pack-mxcrlfuf",
