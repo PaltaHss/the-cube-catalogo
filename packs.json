@@ -4470,10 +4470,10 @@
   "changes": [],
   "_draftAsked": true,
   "banner": "/assets/pack-mxcm5bnm-banner-89d92eb7d5.png",
-  "bannerX": 50,
-  "bannerY": 32,
+  "bannerX": 47,
+  "bannerY": 18,
   "bannerZoom": 100,
-  "bannerFit": "contain"
+  "bannerFit": "cover"
  },
  {
   "id": "pack-mxcrlfuf",
