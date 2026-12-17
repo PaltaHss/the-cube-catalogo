@@ -4467,7 +4467,13 @@
   "glow": -1,
   "hue": 54,
   "hidden": false,
-  "changes": []
+  "changes": [],
+  "_draftAsked": true,
+  "banner": "/assets/pack-mxcm5bnm-banner-89d92eb7d5.png",
+  "bannerX": 50,
+  "bannerY": 32,
+  "bannerZoom": 100,
+  "bannerFit": "cover"
  },
  {
   "id": "pack-mxcrlfuf",
