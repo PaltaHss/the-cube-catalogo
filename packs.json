@@ -7709,6 +7709,12 @@
   "glow": 22,
   "hue": 60,
   "hidden": false,
-  "changes": []
+  "changes": [],
+  "_draftAsked": true,
+  "banner": "/assets/pack-mxcrlfuf-banner-8b4bec0ed4.png",
+  "bannerX": 49,
+  "bannerY": 47,
+  "bannerZoom": 100,
+  "bannerFit": "cover"
  }
 ]
