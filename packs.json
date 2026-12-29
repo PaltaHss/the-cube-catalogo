@@ -3,10 +3,10 @@
   "id": "pack-my8z1q1r",
   "name": "The Cube Zero",
   "desc": "Sobrevive en una ciudad en ruinas: armas, saqueo, infección y hordas de zombis que empeoran con los días. Solo o con amigos",
-  "ver": "1.0.0",
+  "ver": "1.0.1",
   "mods": 238,
   "size": "954 MB",
-  "accent": "#833d43",
+  "accent": "#a20613",
   "icon": "/assets/pack-my8z1q1r-icon-6fe100012d.png",
   "bg": "/assets/pack-my8z1q1r-bg-5efe791d43.png",
   "dim": 35,
@@ -4996,13 +4996,13 @@
    },
    {
     "path": "mods/thecube_terreno-1.0.0.jar",
-    "sha1": "e0a83df559124d2bb8ea2593b141a01d2fd7a49c",
-    "size": 39647
+    "sha1": "bfc8043027a98133508da4db1858d1eb0cfbf756",
+    "size": 43726
    },
    {
     "path": "mods/thecube_tweaks-1.4.0.jar",
-    "sha1": "5f6d18a302785d62d94e2850421e99f967972eec",
-    "size": 5732875
+    "sha1": "27849285115357967b4c4b83e2bbc6fdedd8686c",
+    "size": 5732925
    },
    {
     "path": "mods/the_lost_city-1.5.2-forge-1.20.1.jar",
@@ -5299,7 +5299,7 @@
   "ramRec": 5.5,
   "hidden": true,
   "glow": 0,
-  "hue": 0,
+  "hue": 59,
   "changes": [],
   "_draftAsked": true
  }
