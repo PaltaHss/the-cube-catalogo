@@ -5297,7 +5297,7 @@
   "bannerZoom": 100,
   "bannerFit": "cover",
   "ramRec": 5.5,
-  "hidden": false,
+  "hidden": true,
   "glow": 0,
   "hue": 0,
   "changes": [],
