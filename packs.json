@@ -5273,12 +5273,6 @@
     "path": "shaderpacks/photon_v1.4.zip.txt",
     "sha1": "170ccb185edb493c0b2ecdece9d92689e80132b7",
     "size": 186
-   },
-   {
-    "path": "options.txt",
-    "sha1": "e5821cea246623e8e5ace84686a3c9f1a717c3f9",
-    "size": 13677,
-    "seed": true
    }
   ],
   "javaMajor": 17,
